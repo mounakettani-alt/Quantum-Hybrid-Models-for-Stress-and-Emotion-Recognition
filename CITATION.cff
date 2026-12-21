@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Inside the Quantum Circuit: A Leakage-Controlled Analysis of Entanglement, Redundancy and Noise in Hybrid Models for Stress and Emotion Recognition: code"
+type: software
+license: MIT
+repository-code: "https://github.com/mounakettani-alt/Quantum-Hybrid-Models-for-Stress-and-Emotion-Recognition"
+authors:
+  - family-names: Kettani
+    given-names: Mouna
+    email: mouna.kettani@usmba.ac.ma
+    affiliation: "Sidi Mohamed Ben Abdellah University, Fes, Morocco"
+  - family-names: Abbou
+    given-names: Fouad
+    affiliation: "Al Akhawayn University, Ifrane, Morocco"
+  - family-names: Abdi
+    given-names: Farid
+    affiliation: "Sidi Mohamed Ben Abdellah University, Fes, Morocco"
+  - family-names: Noussi
+    given-names: Nisrine
+    affiliation: "Al Akhawayn University, Ifrane, Morocco"
+  - family-names: Islani
+    given-names: Abdessamad
+    affiliation: "Al Akhawayn University, Ifrane, Morocco"
+preferred-citation:
+  type: article
+  title: "Inside the Quantum Circuit: A Leakage-Controlled Analysis of Entanglement, Redundancy and Noise in Hybrid Models for Stress and Emotion Recognition"
+  journal: "Quantum Machine Intelligence"
+  authors:
+    - family-names: Kettani
+      given-names: Mouna
+    - family-names: Abbou
+      given-names: Fouad
+    - family-names: Abdi
+      given-names: Farid
+    - family-names: Noussi
+      given-names: Nisrine
+    - family-names: Islani
+      given-names: Abdessamad
+  year: 2026

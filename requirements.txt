@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+autograd
+qiskit==1.4.*
+qiskit-aer
+jupyter
